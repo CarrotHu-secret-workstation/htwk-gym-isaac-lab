@@ -1,0 +1,27 @@
+# HTWK Gym - Isaac Lab 2.3.0 (K1 ParameterWalk) runtime dependencies.
+#
+# NOTE: Isaac Lab itself is NOT installed from this file. Install it with its
+# official installer (Linux: `./isaaclab.sh -i`, Windows: `.\isaaclab.bat -i`),
+# which sets up Isaac Sim, omni, isaaclab and the RL extensions. Then install
+# the extra packages below into that environment.
+#
+#   Linux:   ./isaaclab.sh -p -m pip install -r requirements_isaaclab.txt
+#   Windows: .\isaaclab.bat -p -m pip install -r requirements_isaaclab.txt
+#
+# Python 3.10+ is required by Isaac Lab 2.3.0 / Isaac Sim 4.5.
+
+# RSL-RL (on-policy PPO runner) - version pinned to what Isaac Lab 2.3.0 expects
+rsl-rl-lib>=3.0.1
+
+# Gymnasium (gym environment registration / wrappers)
+gymnasium>=0.29
+
+# PyTorch is installed by the Isaac Sim / Isaac Lab installer; keep it in sync
+# with the Isaac Lab requirements. (Listed for reference only.)
+# torch>=2.5.0
+
+# Logging
+tensorboard
+
+# Video recording (rsl_rl record_video / play.py --video)
+imageio[ffmpeg]

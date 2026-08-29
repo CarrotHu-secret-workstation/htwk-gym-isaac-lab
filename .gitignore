@@ -1,0 +1,26 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+venv_isaac/
+
+# Training outputs (logs / tensorboard / checkpoints)
+logs/
+
+# Videos
+videos/
+
+# Isaac Sim asset cache
+resources/K1/.asset_hash
+
+# Timestamped scratch/backup copies
+envs/T1/t1_asset_cfg_*_*.py
+
+# OS files
+.DS_Store
